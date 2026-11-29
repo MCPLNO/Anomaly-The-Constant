@@ -1,0 +1,14 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "7b17239f05a60c01"
+	group: "22477DA49EBEE780"
+	icon: {
+		id: "actuallyadditions:coffee_cup"
+	}
+	id: "7B17239F05A60C01"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [ ]
+}
