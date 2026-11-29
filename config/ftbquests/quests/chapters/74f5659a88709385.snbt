@@ -1,0 +1,81 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "74f5659a88709385"
+	group: "22477DA49EBEE780"
+	icon: {
+		id: "minecraft:command_block"
+	}
+	id: "74F5659A88709385"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["29042FE988F38EEF"]
+			id: "68BFB596DF357BCA"
+			tasks: [
+				{
+					id: "560B745A3EFEABD0"
+					item: { count: 1, id: "mekanism:ingot_uranium" }
+					type: "item"
+				}
+				{
+					id: "0430DC23B0A15145"
+					item: { count: 1, id: "mekanism:dust_fluorite" }
+					type: "item"
+				}
+				{
+					id: "59845A7ECAB08CAA"
+					item: { count: 1, id: "mekanism:dust_sulfur" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["68BFB596DF357BCA"]
+			id: "21130E420690B10E"
+			tasks: [{
+				id: "5D2EF70AAE6BD7B8"
+				item: { count: 1, id: "mekanism:reprocessed_fissile_fragment" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["21130E420690B10E"]
+			id: "18D7C057CA4C031C"
+			tasks: [
+				{
+					id: "26CAF868FED6C4A1"
+					item: { count: 1, id: "mekanism:pellet_plutonium" }
+					type: "item"
+				}
+				{
+					id: "4E79C9ECA7EF9F62"
+					item: { count: 1, id: "mekanism:pellet_polonium" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"18D7C057CA4C031C"
+				"431872E127F7E306"
+			]
+			id: "562B8484382D66B6"
+			tasks: [{
+				id: "75A80DBC96CCA2F7"
+				item: { count: 1, id: "mekanism:basic_control_circuit" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+	]
+}
