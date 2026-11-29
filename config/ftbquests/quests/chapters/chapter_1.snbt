@@ -14,6 +14,12 @@
 		{
 			dependencies: ["63439FC1D98E5418"]
 			id: "0FE2B0ACD5E664BD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "29A7AB32C04CEDD3"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [{
 				count: 64L
 				id: "69866E20A0622F9E"
@@ -26,6 +32,12 @@
 		{
 			dependencies: ["0FE2B0ACD5E664BD"]
 			id: "725935ED4519241C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0E78F86A9EE47163"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6E721148B878E60E"
 				item: { components: { "minecraft:damage": 865 }, count: 1, id: "minecraft:diamond_pickaxe" }
@@ -37,6 +49,12 @@
 		{
 			dependencies: ["725935ED4519241C"]
 			id: "5C64CC205A084CA3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "512F9025A6812777"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [{
 				count: 64L
 				id: "33CC3C98ACB79CEF"
@@ -49,6 +67,12 @@
 		{
 			dependencies: ["5C64CC205A084CA3"]
 			id: "396661771461570B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1D1AD58F31C74971"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3CC8D8655255C73D"
 				item: { count: 1, id: "minecraft:diamond_block" }
@@ -60,6 +84,12 @@
 		{
 			dependencies: ["396661771461570B"]
 			id: "14FE889572F9E990"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0C3C7AFAF43B29F9"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [{
 				id: "755F93682385B612"
 				item: { count: 1, id: "minecraft:crafting_table" }
@@ -71,6 +101,12 @@
 		{
 			dependencies: ["14FE889572F9E990"]
 			id: "54CBF1CA674CC15B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "12CB279CE28D2BE8"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [{
 				id: "304C50339D8F8C20"
 				item: { count: 1, id: "minecraft:furnace" }
@@ -82,6 +118,12 @@
 		{
 			dependencies: ["54CBF1CA674CC15B"]
 			id: "39C1F0702852AFA3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0359B2834D2897C8"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [{
 				id: "567A0BAE70311B98"
 				item: { count: 1, id: "mekanismgenerators:heat_generator" }
@@ -93,6 +135,12 @@
 		{
 			dependencies: ["39C1F0702852AFA3"]
 			id: "00E3D7D51F905F77"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "24CDD79C39A38A08"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6215B22D8D2C832B"
 				item: { count: 1, id: "minecraft:bucket" }
@@ -107,6 +155,12 @@
 				"00E3D7D51F905F77"
 			]
 			id: "4A4715602F363633"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6E5CC26747F39D1D"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4B8B9FA3638A67B5"
 				item: { count: 1, id: "minecraft:water_bucket" }
@@ -121,6 +175,12 @@
 				"00E3D7D51F905F77"
 			]
 			id: "4CCEF9F5AA46A2E8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5EFA8CFE12929C71"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [
 				{
 					count: 2L
@@ -141,6 +201,12 @@
 		{
 			dependencies: ["4CCEF9F5AA46A2E8"]
 			id: "026CE89947E23E17"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0FF66E1557CB276B"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6DA92874743C0ACE"
 				item: { count: 1, id: "ae2cs:crystal_pulverizer" }
@@ -153,6 +219,12 @@
 			dependencies: ["026CE89947E23E17"]
 			id: "2C579AD9219F54CC"
 			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "48E966715CF725C8"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7469285D497A2434"
 				item: { components: { "ae2cs:side_config_for_memory_card": { side_policies: { down: "all", east: "all", north: "all", south: "all", up: "all", west: "all" } } }, count: 1, id: "ae2cs:crystal_growth_chamber" }
@@ -164,6 +236,12 @@
 		{
 			dependencies: ["026CE89947E23E17"]
 			id: "2926A71A7D33502B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "00E379F6A3B8DF10"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1D23639CD56E2C84"
 				item: { count: 1, id: "minecraft:bedrock" }
@@ -176,17 +254,25 @@
 			dependencies: ["02490E1974B5028A"]
 			id: "1CAEDEE4449750B3"
 			optional: true
-			rewards: [{
-				id: "5198A198FD9CD508"
-				item: {
-					components: {
-						"ae2:stored_energy": 20000.0d
+			rewards: [
+				{
+					id: "5198A198FD9CD508"
+					item: {
+						components: {
+							"ae2:stored_energy": 20000.0d
+						}
+						count: 1
+						id: "ae2omnicells:portable_quantum_omni_cell_64k"
 					}
-					count: 1
-					id: "ae2omnicells:portable_quantum_omni_cell_64k"
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					exclude_from_claim_all: true
+					id: "0FCCD18C717B55BA"
+					table_id: 4630899896966764617L
+					type: "random"
+				}
+			]
 			tasks: [{
 				consume_items: true
 				id: "3D434370C595AF3E"
@@ -217,6 +303,12 @@
 					}
 					type: "item"
 				}
+				{
+					exclude_from_claim_all: true
+					id: "1E15A6DDFABD8F16"
+					table_id: 4630899896966764617L
+					type: "random"
+				}
 			]
 			tasks: [{
 				id: "5FAB838E85B0952C"
@@ -230,6 +322,12 @@
 			dependencies: ["2926A71A7D33502B"]
 			id: "31BC5FA4DA03017B"
 			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5A4CCC151461B818"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [
 				{
 					id: "4E1AE3176D663318"
@@ -249,6 +347,12 @@
 			dependencies: ["2926A71A7D33502B"]
 			id: "02490E1974B5028A"
 			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "60C6463D5B1F72D2"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4DD85C0607CDD6B5"
 				item: { count: 1, id: "ae2:controller" }
@@ -260,6 +364,12 @@
 		{
 			dependencies: ["2926A71A7D33502B"]
 			id: "17FEB7575279AA71"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "72807C242C71813E"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4A31F08866BD7722"
 				item: { count: 1, id: "minecraft:iron_ingot" }
@@ -271,6 +381,12 @@
 		{
 			dependencies: ["17FEB7575279AA71"]
 			id: "5A04205B40374754"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "531F2ACB3B7AB2DC"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [
 				{
 					id: "128FD2D696533C55"
@@ -289,6 +405,12 @@
 		{
 			dependencies: ["5A04205B40374754"]
 			id: "20F1425DFAE6B535"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4D96E19B4664D9A6"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [
 				{
 					id: "1CB8A8CA3D9D117A"
@@ -307,6 +429,12 @@
 		{
 			dependencies: ["39C1F0702852AFA3"]
 			id: "642906386914D502"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2F7CEEC331A4D6A3"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [{
 				id: "686860457057333A"
 				item: { count: 1, id: "mekmm:large_heat_generator" }
@@ -319,6 +447,12 @@
 			dependencies: ["20F1425DFAE6B535"]
 			id: "502C806F416D8476"
 			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7A4738D91C23076D"
+				table_id: 4630899896966764617L
+				type: "random"
+			}]
 			tasks: [{
 				id: "523413E0FB908EAA"
 				item: { count: 1, id: "ae2:creative_energy_cell" }
